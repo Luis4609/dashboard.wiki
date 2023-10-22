@@ -1,0 +1,1 @@
+Para realizar el backend, se ha optado por crear una aplicación con el framework de Java, Spring y dentro de este, el proyecto Spring Boot
