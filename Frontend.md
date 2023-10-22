@@ -1,0 +1,1 @@
+Para la aplicación frontend, se utilizara ReactJS, una librería de JavaScript
