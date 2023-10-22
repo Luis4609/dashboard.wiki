@@ -1,1 +1,1 @@
-Welcome to the dashboard wiki!
+Descripción y distintos enlaces que funcionaran como documentación del proyecto Dashboard.
